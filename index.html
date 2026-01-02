@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chemical Safety Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>🧪 Chemical Safety Analyzer</h1>
+    <p class="subtitle">Smart safety analysis for chemical substances</p>
+
+    <div class="card">
+        <label>Enter chemical name:</label>
+        <input type="text" id="chemicalInput" placeholder="e.g. HCl, Ethanol, Acetone" oninput="filterDropdown()">
+
+        <label>Select common chemicals:</label>
+        <input type="text" id="searchDropdown" placeholder="Search chemical..." oninput="filterDropdown()">
+        <select id="chemicalSelect" size="5" onchange="fillInput()"></select>
+
+        <button onclick="checkChemical()">Analyze Safety</button>
+    </div>
+
+    <div id="result" class="result hidden"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
